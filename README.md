@@ -6,9 +6,8 @@ Premium, responsive frontend website for Stirling Consultants built with HTML, C
 
 - `index.html` - Main page structure and all sections
 - `css/styles.css` - Visual system, responsive layout, interactions, and component styling
-- `js/main.js` - Navigation behavior, animations, theme toggle, testimonial slider, FAB logic, and form handling
+- `js/main.js` - Navigation behavior, animations, theme toggle, FAB logic, and form handling
 - `assets/images/icon.jpg` - Logo icon
-- `assets/images/cover.jpg` - Brand cover image
 
 ## How to Run Locally
 
